@@ -1,15 +1,9 @@
-class Solution(object):
-    def containsDuplicate(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: bool
-        """
+class Solution:
+    def containsDuplicate(self, nums: list[int]) -> bool:
         h={}
         for i in range(len(nums)):
-            if nums[i] in h:
-                return True
-            else:
+            if nums[i] not in h:
                 h[nums[i]]=1
+            else:
+                return True
         return False
-
-        
