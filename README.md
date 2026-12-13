@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0242-valid-anagram) |
 | [1189-maximum-number-of-balloons](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1189-maximum-number-of-balloons) |
+| [1844-replace-all-digits-with-characters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1844-replace-all-digits-with-characters) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Counting
 |  |
