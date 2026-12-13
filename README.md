@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0242-valid-anagram) |
+| [0848-shifting-letters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0848-shifting-letters) |
 | [1189-maximum-number-of-balloons](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1844-replace-all-digits-with-characters) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0628-maximum-product-of-three-numbers) |
 | [0733-flood-fill](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0733-flood-fill) |
+| [0848-shifting-letters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0877-stone-game) |
 | [1386-cinema-seat-allocation](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1386-cinema-seat-allocation) |
 | [1480-running-sum-of-1d-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1480-running-sum-of-1d-array) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0238-product-of-array-except-self) |
+| [0848-shifting-letters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0848-shifting-letters) |
 | [1480-running-sum-of-1d-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1480-running-sum-of-1d-array) |
 | [3903-smallest-stable-index-i](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3904-smallest-stable-index-ii) |
