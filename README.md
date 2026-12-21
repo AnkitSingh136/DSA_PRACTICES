@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0189-rotate-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0877-stone-game) |
+| [1518-water-bottles](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1518-water-bottles) |
 | [2029-stone-game-ix](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2029-stone-game-ix) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1518-water-bottles](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1518-water-bottles) |
 | [2295-replace-elements-in-an-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3867-sum-of-gcd-of-formed-pairs) |
