@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0733-flood-fill) |
 | [0848-shifting-letters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0877-stone-game) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1386-cinema-seat-allocation](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1386-cinema-seat-allocation) |
 | [1480-running-sum-of-1d-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1480-running-sum-of-1d-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0204-count-primes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0877-stone-game) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1518-water-bottles](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1518-water-bottles) |
 | [2029-stone-game-ix](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2029-stone-game-ix) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
