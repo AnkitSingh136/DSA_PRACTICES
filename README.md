@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0485-max-consecutive-ones) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0977-squares-of-a-sorted-array) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0069-sqrtx) |
+| [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 ## Heap (Priority Queue)
 |  |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
 | [1386-cinema-seat-allocation](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1386-cinema-seat-allocation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Minimax
@@ -264,4 +268,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0204-count-primes) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
