@@ -8,18 +8,18 @@ class Solution {
                 noAlphaNum+=c;
             }
         }
-        String rev="";
-        for (int i=noAlphaNum.length()-1;i>=0;i--){
-            rev+=noAlphaNum.charAt(i);
+        int i=0;
+        int j=noAlphaNum.length()-1;
+        while(i<j){
+            if(noAlphaNum.charAt(i)!=noAlphaNum.charAt(j)){
+                return false;
+            }
+            i++;
+            j--;
         }
-        return noAlphaNum.equals(rev);
+        return true;
     }
 }
-
-
-
-
-
 
 
 
