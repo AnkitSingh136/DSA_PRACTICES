@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0056-merge-intervals) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0128-longest-consecutive-sequence) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0200-number-of-islands) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 ## Heap (Priority Queue)
