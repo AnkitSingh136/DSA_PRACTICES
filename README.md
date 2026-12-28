@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 | [1189-maximum-number-of-balloons](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1189-maximum-number-of-balloons) |
+| [1207-unique-number-of-occurrences](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1207-unique-number-of-occurrences) |
 | [1386-cinema-seat-allocation](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1386-cinema-seat-allocation) |
 | [2295-replace-elements-in-an-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2295-replace-elements-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0848-shifting-letters) |
 | [0877-stone-game](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0977-squares-of-a-sorted-array) |
+| [1207-unique-number-of-occurrences](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1386-cinema-seat-allocation](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1386-cinema-seat-allocation) |
 | [1480-running-sum-of-1d-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1480-running-sum-of-1d-array) |
