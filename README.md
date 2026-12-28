@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0049-group-anagrams) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0189-rotate-array) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0011-container-with-most-water) |
 | [1386-cinema-seat-allocation](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1386-cinema-seat-allocation) |
 | [2029-stone-game-ix](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2029-stone-game-ix) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
