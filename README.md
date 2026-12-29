@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
+| [0560-subarray-sum-equals-k](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0560-subarray-sum-equals-k) |
 | [1189-maximum-number-of-balloons](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1189-maximum-number-of-balloons) |
 | [1207-unique-number-of-occurrences](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1207-unique-number-of-occurrences) |
 | [1386-cinema-seat-allocation](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1386-cinema-seat-allocation) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0733-flood-fill) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0560-subarray-sum-equals-k) |
 | [0848-shifting-letters](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0848-shifting-letters) |
 | [1480-running-sum-of-1d-array](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/1480-running-sum-of-1d-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/2574-left-and-right-sum-differences) |
