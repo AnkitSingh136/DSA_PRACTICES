@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0349-intersection-of-two-arrays) |
 ## Heap (Priority Queue)
@@ -304,4 +305,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AnkitSingh136/DSA_PRACTICES/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
